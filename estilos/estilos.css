@@ -34,10 +34,31 @@ section#telefone{
     background-position: center center;
   
 }
+section#redes{
+    display: flex;
+    flex-direction: column;
+    text-align:right;
+    
+}
+section#redes img{
+    width: 50px;
+    margin: 10px;
+    border-radius: 1000%;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.648);
+}
+
 iframe#tela{
     position: relative;
     top: 80px ;
     left: 22px;
     width: 267px;
     height:471px ;
+}
+section#redes img:hover{
+
+    border: 4px solid #ffffff4d;
+}
+a#top{
+    margin-top: 150px;
 }
